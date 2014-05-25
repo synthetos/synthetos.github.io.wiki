@@ -5,5 +5,5 @@ text is here.
  - update it (pull)
  - edit tinyg-binaries.json
  - git add -u
- - git commit -M"update"
+ - git commit -m"update"
  - git push
