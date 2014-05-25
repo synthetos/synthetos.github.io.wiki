@@ -1,5 +1,5 @@
 # Updating the hexes
-text is here.
+page is here    http://synthetos.github.io/
 
  - cd to synthetos.github.io local repo
  - update it (pull)
