@@ -1,1 +1,2 @@
-asdasdas
+- Update the local repo from the github using a pull
+- 
