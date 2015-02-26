@@ -5,7 +5,7 @@ page is here    http://synthetos.github.io/
  - git status (make sure it's clean)
  - git pull (update from github in case any changes have occurred)
  - add the new hex file to the binaries directory. Obey naming conventions for the hex
- - generate the checksum with the command `shasum` tinyg-edge-440.13.hex` (or whatever)
+ - generate the checksum with the command `shasum tinyg-edge-440.13.hex` (or whatever)
  - edit tinyg-binaries.json
  - git add -u
  - git commit -m"update edge to 440.13"  (or whatever)
